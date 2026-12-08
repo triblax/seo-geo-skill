@@ -113,6 +113,9 @@ Opravy sú vítané, najmä s odkazom na **oficiálny** zdroj. Prosím, neposiel
 
 ## Ďalšie bezplatné nástroje od autora
 
+Autorom skillu je **Juraj Petrík (triblax)**, PHP vývojár a analytik. Ak potrebujete pomôcť s analýzou,
+vývojom alebo optimalizáciou webovej aplikácie, pozrite si **[triblax.zaujimave.info](https://triblax.zaujimave.info/)**.
+
 Ak vám skill pomohol, pozrite si aj ďalšie bezplatné projekty od rovnakého autora:
 
 - **[tools.0x007.vip](https://tools.0x007.vip/)** – bezplatné nástroje pre Windows: rýchle hľadanie súborov

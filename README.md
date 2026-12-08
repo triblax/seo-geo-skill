@@ -112,6 +112,9 @@ that are only supported by third-party studies; those go to `myths.md` as "unpro
 
 ## More free tools from the author
 
+The skill is made by **Juraj Petrík (triblax)**, a PHP developer and analyst. If you need help with the
+analysis, development or optimization of a web application, see **[triblax.zaujimave.info](https://triblax.zaujimave.info/en/)**.
+
 If this skill helped you, have a look at other free projects by the same author:
 
 - **[tools.0x007.vip](https://tools.0x007.vip/)** – free Windows tools: fast file search (fastfind), finding
