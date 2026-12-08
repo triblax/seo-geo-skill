@@ -62,4 +62,6 @@ references.
 - Anthropic crawlers (ClaudeBot, Claude-SearchBot, Claude-User):
   https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler
 - Perplexity crawlers (PerplexityBot, Perplexity-User): https://docs.perplexity.ai/guides/bots
-- Apple (Applebot, Applebot-Extended): https://support.apple.com/en-us/119829
+- Apple (Applebot, Applebot-Extended, nosnippet, isAccessibleForFree, Apple Search ranking factors):
+  https://support.apple.com/en-us/119829
+- Apple Business (formerly Apple Business Connect; Maps place cards, brands): https://businessconnect.apple.com/

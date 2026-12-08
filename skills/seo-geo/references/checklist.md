@@ -49,6 +49,8 @@ Copy the list, tick what passes, note evidence for what fails. Blockers first.
       the owner's decision; `/robots.txt` itself is never blocked.
 - [ ] No `nosnippet` on main content unless intended; no `noarchive`/`nocache` if you want Bing Copilot
       citations (Bing: noarchive keeps content out of Copilot, nocache limits it to URL, title, snippet).
+- [ ] Apple: Applebot allowed (or a Googlebot group it can follow); `nosnippet` only where Apple AI answers
+      are unwanted; paywalled pages marked `isAccessibleForFree: false`.
 - [ ] Sections start with direct answers; descriptive headings; facts with sources (heuristic).
 
 ## Speed and experience

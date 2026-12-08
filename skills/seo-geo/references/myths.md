@@ -15,6 +15,8 @@ Use this list when the user (or a blog, tool or another skill) proposes an SEO/G
 | "GPTBot powers ChatGPT search, allow it for visibility" | Wrong | ChatGPT search uses `OAI-SearchBot`; `GPTBot` is for training. |
 | "Blocking ClaudeBot removes you from Claude search" | Wrong | Claude search indexing uses `Claude-SearchBot`; `ClaudeBot` is training. |
 | "Blocking Google-Extended hurts rankings or AI Overviews" | Wrong | Google-Extended has no effect on Search inclusion or ranking. |
+| "Blocking Applebot-Extended removes you from Siri / Spotlight" | Wrong | It only controls training; pages stay in Apple search and it is not used for ranking. |
+| "Crawl-delay slows down every crawler" | Wrong | Google and Apple ignore it (Anthropic supports it). |
 | "Meta keywords help" | Wrong | Google does not use the keywords meta tag. |
 | "Sitemap priority/changefreq boost pages" | Wrong | Google ignores both; Seznam: priority has no ranking effect. |
 | "Update the date regularly to look fresh" | Wrong, risky | lastmod/dateModified must reflect real changes; Google ignores inaccurate lastmod. |

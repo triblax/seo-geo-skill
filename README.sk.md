@@ -3,8 +3,8 @@
 [English](README.md) | **Slovensky**
 
 Bezplatný **skill** s otvoreným kódom, ktorý naučí Clauda, ako urobiť web ľahko nájditeľný vo
-vyhľadávačoch **Google, Bing a Seznam** aj v **odpovediach AI** (Google AI Overviews a AI Mode, Bing Copilot, vyhľadávanie
-ChatGPT, Perplexity, Claude).
+vyhľadávačoch **Google, Bing a Seznam** aj v **odpovediach AI** (Google AI Overviews a AI Mode, Bing Copilot, Apple Siri a Spotlight,
+vyhľadávanie ChatGPT, Perplexity, Claude).
 
 Čím sa líši: pravidlá vychádzajú z **oficiálnej dokumentácie** Google, Bingu, Seznamu, OpenAI, Anthropicu,
 Perplexity a Apple (odkazy v [`sources.md`](skills/seo-geo/references/sources.md), naposledy overené
@@ -94,6 +94,7 @@ skill v nastaveniach aplikácie. Aktuálne umiestnenie v menu a požiadavky náj
 | [`eeat-ymyl.md`](skills/seo-geo/references/eeat-ymyl.md) | dôveryhodnosť, zdravie a peniaze, obsah tvorený AI |
 | [`ai-search-geo.md`](skills/seo-geo/references/ai-search-geo.md) | AI Overviews, Copilot, ChatGPT, Perplexity, Claude; tabuľka AI robotov |
 | [`bing-seznam-indexnow.md`](skills/seo-geo/references/bing-seznam-indexnow.md) | Bing, Seznam, IndexNow |
+| [`apple.md`](skills/seo-geo/references/apple.md) | Apple: Siri, Spotlight, Safari, Apple Intelligence, Applebot |
 | [`myths.md`](skills/seo-geo/references/myths.md) | rady, ktoré sú nepravdivé, zastarané alebo nepreukázané |
 | [`checklist.md`](skills/seo-geo/references/checklist.md) | kontrolný zoznam pred spustením a pri kontrole |
 | [`sources.md`](skills/seo-geo/references/sources.md) | oficiálne zdroje |

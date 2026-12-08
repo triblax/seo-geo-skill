@@ -3,8 +3,8 @@
 **English** | [Slovensky](README.sk.md)
 
 A free, open-source **skill** that teaches Claude how to make websites easy to find in **Google, Bing,
-Seznam** and in **AI answers** (Google AI Overviews and AI Mode, Bing Copilot, ChatGPT search,
-Perplexity, Claude).
+Seznam** and in **AI answers** (Google AI Overviews and AI Mode, Bing Copilot, Apple Siri and Spotlight,
+ChatGPT search, Perplexity, Claude).
 
 What makes it different: the rules come from the **official documentation** of Google, Bing, Seznam,
 OpenAI, Anthropic, Perplexity and Apple (links in [`sources.md`](skills/seo-geo/references/sources.md),
@@ -93,6 +93,7 @@ requirements.
 | [`eeat-ymyl.md`](skills/seo-geo/references/eeat-ymyl.md) | trust, health and money topics, AI-generated content |
 | [`ai-search-geo.md`](skills/seo-geo/references/ai-search-geo.md) | AI Overviews, Copilot, ChatGPT, Perplexity, Claude; AI crawler table |
 | [`bing-seznam-indexnow.md`](skills/seo-geo/references/bing-seznam-indexnow.md) | Bing, Seznam (Czech market), IndexNow |
+| [`apple.md`](skills/seo-geo/references/apple.md) | Apple: Siri, Spotlight, Safari, Apple Intelligence, Applebot |
 | [`myths.md`](skills/seo-geo/references/myths.md) | advice that is wrong, outdated or unproven |
 | [`checklist.md`](skills/seo-geo/references/checklist.md) | launch / review checklist |
 | [`sources.md`](skills/seo-geo/references/sources.md) | official sources |

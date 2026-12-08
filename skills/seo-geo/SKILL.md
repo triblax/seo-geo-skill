@@ -2,12 +2,12 @@
 name: seo-geo
 description: >-
   Search engine optimization (SEO) and AI-search optimization (GEO/AEO) grounded in the official
-  documentation of Google, Bing, Seznam and the AI crawler operators. Use when building, reviewing or
+  documentation of Google, Bing, Seznam, Apple and the AI crawler operators. Use when building, reviewing or
   debugging a page or site for search visibility: titles, meta descriptions, headings, internal links,
   canonical, noindex, robots.txt, sitemaps and lastmod, IndexNow, hreflang, schema.org / JSON-LD, Search
   Console, "page not indexed", E-E-A-T and YMYL (health, money), AI-generated content, Core Web Vitals,
   HTTP caching and firewalls when they affect crawling, and visibility in Google AI Overviews / AI Mode,
-  Bing Copilot, ChatGPT search, Perplexity and Claude. Also use to judge SEO/GEO advice (llms.txt, FAQ
+  Bing Copilot, Apple Siri / Spotlight / Safari, ChatGPT search, Perplexity and Claude. Also use to judge SEO/GEO advice (llms.txt, FAQ
   schema, chunking, "GEO scores"), even when the user only asks "is this SEO friendly?".
 ---
 
@@ -49,8 +49,8 @@ Stop at a layer that is broken: a perfect title does not matter on a page Google
    Much stricter for YMYL topics.
 6. **AI search / GEO** (`references/ai-search-geo.md`). Search Console "Search generative AI" setting, AI
    crawler policy per bot purpose, content that is easy to quote.
-7. **Other engines** (`references/bing-seznam-indexnow.md`). IndexNow, Bing (noarchive/nocache and
-   Copilot), Seznam.
+7. **Other engines** (`references/bing-seznam-indexnow.md`, `references/apple.md`). IndexNow, Bing
+   (noarchive/nocache and Copilot), Seznam, Apple (Applebot, Siri, Spotlight, Safari, Apple Intelligence).
 8. **Experience and speed** (`references/technical.md#core-web-vitals`). LCP, INP, CLS.
 9. **Measure.** Search Console (incl. generative AI reports), Bing Webmaster Tools, Seznam Webmaster,
    server logs. Without measurement, changes are guesses.
@@ -95,6 +95,8 @@ content, never invent facts, prices, ratings, authors or dates, and tell the use
 - A named `User-agent` group in robots.txt **replaces** the `*` group for that bot; adding
   `User-agent: Googlebot / Allow: /` silently drops all `*` Disallow rules for Googlebot.
 - Bing: `noarchive` keeps content out of Copilot answers; `nocache` limits Copilot to URL, title, snippet.
+- Apple: without an `Applebot` group, Applebot follows the `Googlebot` group; `Applebot-Extended` only
+  controls training and is not a ranking factor; `nosnippet` keeps content out of Apple AI answers.
 - Googlebot processes only the **first 2 MB** of each HTML/CSS/JS file (PDF: 64 MB).
 - Google indexes the **mobile** version first.
 - AI-made content is not penalized for being AI-made; low-value, inaccurate or mass-produced pages are
@@ -120,6 +122,7 @@ content, never invent facts, prices, ratings, authors or dates, and tell the use
 | `references/eeat-ymyl.md` | E-E-A-T, Who/How/Why, YMYL, AI-generated content |
 | `references/ai-search-geo.md` | Google AI features, Search Console control, AI crawler table, robots.txt example, quotable content, shops and local |
 | `references/bing-seznam-indexnow.md` | Bing and Copilot, Seznam, IndexNow |
+| `references/apple.md` | Applebot, Apple Search ranking factors, Siri / Spotlight / Safari, Apple AI answers, Apple Business |
 | `references/myths.md` | popular advice that is wrong, outdated or unproven |
 | `references/checklist.md` | launch / review checklist |
 | `references/sources.md` | official sources with verification date |
